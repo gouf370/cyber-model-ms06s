@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "esbuild": "^0.25.11",
+    "lucide": "^0.468.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.180.0"
+  },
+  "type": "module",
+  "name": "ms06s-kit-lab",
+  "scripts": {
+    "build": "node verify.mjs && node verify-ink.mjs && node build.mjs",
+    "offline": "node offline.mjs",
+    "check": "npm run build && node contacts.mjs && node test-ui.mjs && npm run offline && node test-ui.mjs --offline"
+  },
+  "devDependencies": {
+    "jsdom": "^27.2.0",
+    "three-mesh-bvh": "^0.9.5"
+  },
+  "private": true,
+  "version": "0.0.1"
+}

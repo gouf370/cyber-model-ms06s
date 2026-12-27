@@ -1,0 +1,154 @@
+{
+  "groups": 16,
+  "units": 322,
+  "codes": 243,
+  "meshes": 963,
+  "tris": 442558,
+  "marked": 100,
+  "clear": 4,
+  "minArea": 7.631682298047835e-9,
+  "poses": 101,
+  "rigidChecks": 32421,
+  "axisChecks": 2828,
+  "views": 612,
+  "isolatedPickBuffers": [
+    "head-a8",
+    "head-a6",
+    "spikes-b11-0",
+    "spikes-b11-1",
+    "spikes-b11-2",
+    "shield-b2",
+    "right-leg-d4-outer",
+    "left-leg-d4-outer",
+    "pack-i13-r",
+    "left-foot-a20"
+  ],
+  "near": [
+    {
+      "percent": 0,
+      "pairs": 140,
+      "boxed": 75,
+      "hits": []
+    },
+    {
+      "percent": 5,
+      "pairs": 140,
+      "boxed": 76,
+      "hits": []
+    },
+    {
+      "percent": 10,
+      "pairs": 140,
+      "boxed": 77,
+      "hits": []
+    },
+    {
+      "percent": 15,
+      "pairs": 140,
+      "boxed": 78,
+      "hits": []
+    },
+    {
+      "percent": 20,
+      "pairs": 140,
+      "boxed": 77,
+      "hits": []
+    },
+    {
+      "percent": 25,
+      "pairs": 140,
+      "boxed": 78,
+      "hits": []
+    },
+    {
+      "percent": 30,
+      "pairs": 140,
+      "boxed": 77,
+      "hits": []
+    },
+    {
+      "percent": 35,
+      "pairs": 140,
+      "boxed": 77,
+      "hits": []
+    },
+    {
+      "percent": 40,
+      "pairs": 140,
+      "boxed": 76,
+      "hits": []
+    },
+    {
+      "percent": 45,
+      "pairs": 140,
+      "boxed": 74,
+      "hits": []
+    },
+    {
+      "percent": 50,
+      "pairs": 140,
+      "boxed": 73,
+      "hits": []
+    },
+    {
+      "percent": 55,
+      "pairs": 140,
+      "boxed": 73,
+      "hits": []
+    },
+    {
+      "percent": 60,
+      "pairs": 140,
+      "boxed": 72,
+      "hits": []
+    },
+    {
+      "percent": 65,
+      "pairs": 140,
+      "boxed": 71,
+      "hits": []
+    },
+    {
+      "percent": 70,
+      "pairs": 140,
+      "boxed": 71,
+      "hits": []
+    },
+    {
+      "percent": 75,
+      "pairs": 140,
+      "boxed": 71,
+      "hits": []
+    },
+    {
+      "percent": 80,
+      "pairs": 140,
+      "boxed": 69,
+      "hits": []
+    },
+    {
+      "percent": 85,
+      "pairs": 140,
+      "boxed": 69,
+      "hits": []
+    },
+    {
+      "percent": 90,
+      "pairs": 140,
+      "boxed": 69,
+      "hits": []
+    },
+    {
+      "percent": 95,
+      "pairs": 140,
+      "boxed": 69,
+      "hits": []
+    },
+    {
+      "percent": 100,
+      "pairs": 140,
+      "boxed": 69,
+      "hits": []
+    }
+  ]
+}

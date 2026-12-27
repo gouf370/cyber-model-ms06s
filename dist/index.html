@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<meta name="theme-color" content="#101215">
+<title>MS-06S 夏亚专用扎古 II · 模型拆解台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff5343' d='M20 0 39 10 20 20 1 10ZM1 14 18 23V40L1 30ZM39 14 22 23V40L39 30Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+<button class="brand" data-act="home" title="返回整机" aria-label="模型拆解台首页">
+<svg width="39" height="39" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+<path fill="#ff5747" d="m21 1 18.7 10L21 21 2.3 11Z"/>
+<path fill="#fc4939" d="m2 15 17 9.2V41L2 31.6v-6L13.7 32v-4.4L2 21.3Z"/>
+<path fill="#df3b31" d="M40 15 23 24.2V41l17-9.4V25.5L28.3 32v-4.4L40 21.3Z"/>
+<path d="M14 10.9 21 7l6.9 3.9-6.9 3.7Z" fill="#111317"/>
+</svg>
+<span>模型拆解台<small>MODEL KIT LAB</small></span>
+</button>
+<nav aria-label="工作模式">
+<button data-act="tab" data-val="lab"><i data-i="Box"></i><span>三维拆解</span></button>
+<button data-act="tab" data-val="steps"><i data-i="Layers"></i><span>拼装步骤</span></button>
+<button data-act="tab" data-val="process"><i data-i="Workflow"></i><span>建模流程</span></button>
+</nav>
+<div class="links"><a href="https://manual.bandai-hobby.net/menus/detail/834" title="万代说明书 834" aria-label="万代说明书" target="_blank" rel="noopener noreferrer"><i data-i="BookOpen"></i><span>原版说明书</span></a><em></em><button data-act="help" aria-label="操作帮助" title="操作帮助"><i data-i="CircleHelp"></i></button></div>
+</header>
+<main>
+<div id="scrim" data-act="drawer"></div>
+<aside>
+<div id="sidehead"></div>
+<div id="searchbox"><i data-i="Search"></i><input id="search" type="search" autocomplete="off" placeholder="搜索板号、部件或贴纸 #10" aria-label="搜索板号、部件或贴纸 #10"><kbd>/</kbd></div>
+<div id="list"></div>
+<div id="sidefoot"></div>
+</aside>
+<section id="stage" aria-label="三维模型视窗">
+<div class="grid"></div>
+<div id="view">
+<svg id="ground" aria-hidden="true"></svg>
+<canvas id="canvas" tabindex="0" aria-label="三维拆解台，拖动旋转，滚轮缩放，点击零件选择"></canvas>
+<div id="overlay"></div>
+</div>
+<button class="drawer" aria-label="展开或收起目录" data-act="drawer" title="展开或收起目录"><i data-i="PanelLeft"></i></button>
+<div id="title"></div>
+<div id="modes" class="island">
+<button data-act="mode" data-val="solid" title="实体"><i data-i="Box"></i><span>实体</span></button>
+<button data-act="mode" data-val="wire" title="线框"><i data-i="Grid"></i><span>线框</span></button>
+<button data-act="mode" data-val="frame" title="内架"><i data-i="Boxes"></i><span>内架</span></button>
+</div>
+<div id="tools" class="island">
+<button data-act="in" title="放大 (+)" aria-label="放大"><i data-i="Plus"></i></button>
+<button data-act="out" title="缩小 (-)" aria-label="缩小"><i data-i="Minus"></i></button>
+<button data-act="fit" title="适应窗口 (F)" aria-label="适应窗口"><i data-i="Scan"></i></button>
+<hr>
+<button data-act="tags" title="部件标注" aria-label="部件标注"><i data-i="ScanText"></i></button>
+<button data-act="settings" title="显示设置" aria-label="显示设置"><i data-i="SlidersHorizontal"></i></button>
+<button data-act="screen" title="全屏" aria-label="全屏"><i data-i="Maximize"></i></button>
+</div>
+<div id="panel" class="float" hidden></div>
+<div id="note"></div>
+<div id="selected" class="float" hidden></div>
+<div id="bottom">
+<div id="exploder" class="island">
+<label for="explode"><i data-i="Split"></i><span>拆解程度</span></label>
+<input id="explode" type="range" min="0" max="100" step="1" value="0">
+<output for="explode">0%</output>
+<em></em>
+<button data-act="reset" aria-label="全部复位" title="全部复位 (R)"><i data-i="RotateCcw"></i><span>复位</span></button>
+</div>
+</div>
+<div id="angles" class="island">
+<button data-act="angle" data-val="iso" title="默认视角"><i data-i="Orbit"></i>3D</button>
+<button data-act="angle" data-val="front">正面</button>
+<button data-act="angle" data-val="side">侧面</button>
+<button data-act="angle" data-val="rear">背面</button>
+</div>
+<div id="axis"></div>
+<div class="rights">说明书版权归万代所有，如有侵权请联系本站删除。<br>模型样例仅供参考，非精准 CAD 建模结果，不可直接用于 3D 打印。</div>
+<div id="loading">正在构建三维模型…</div>
+</section>
+</main>
+<dialog id="modal"></dialog>
+<script src="./lab.js"></script>
+</body>
+</html>

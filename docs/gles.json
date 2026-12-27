@@ -1,0 +1,22 @@
+{
+  "shield": {
+    "alphaMaskIoU": 0.99431,
+    "gpuChanged": 10024,
+    "cpuChanged": 9960
+  },
+  "reverse": {
+    "alphaMaskIoU": 0.99431,
+    "gpuChanged": 0,
+    "cpuChanged": 0
+  },
+  "shoulder": {
+    "alphaMaskIoU": 0.99489,
+    "gpuChanged": 5627,
+    "cpuChanged": 5635
+  },
+  "full": {
+    "alphaMaskIoU": 0.98523,
+    "gpuChanged": 1319,
+    "cpuChanged": 1320
+  }
+}

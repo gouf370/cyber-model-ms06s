@@ -1,0 +1,817 @@
+{
+  "hosts": 55,
+  "places": 118,
+  "transfer": 43,
+  "sticker": 75,
+  "projected": {
+    "total": 211,
+    "labels": 117,
+    "molded": 94,
+    "minLabelAreaRatio": 0.9999966103098982,
+    "maxLabelAreaRatio": 1.0000001858449032
+  },
+  "seating": {
+    "vertexCount": 85039,
+    "maxObservedDistanceMm": 0.018
+  },
+  "views": 68,
+  "registrations": 300,
+  "placement": [
+    {
+      "unit": "head-a6",
+      "symbol": "み",
+      "description": "单眼粉色圆贴",
+      "changed": 1101
+    },
+    {
+      "unit": "head-b9",
+      "symbol": "い",
+      "description": "面罩两侧小字",
+      "changed": 794
+    },
+    {
+      "unit": "head-b9",
+      "symbol": "い",
+      "description": "面罩两侧小字",
+      "changed": 794
+    },
+    {
+      "unit": "head-b5",
+      "symbol": "う",
+      "description": "头盔后方黄黑带",
+      "changed": 998
+    },
+    {
+      "unit": "head-b5",
+      "symbol": "こ",
+      "description": "头盔侧面双斜线",
+      "changed": 1355
+    },
+    {
+      "unit": "head-b5",
+      "symbol": "こ",
+      "description": "头盔侧面双斜线",
+      "changed": 1355
+    },
+    {
+      "unit": "body-f27",
+      "symbol": 21,
+      "description": "背包内侧白色警示",
+      "changed": 1308
+    },
+    {
+      "unit": "body-a23",
+      "symbol": 14,
+      "description": "舱门横线",
+      "changed": 1038
+    },
+    {
+      "unit": "body-a2",
+      "symbol": "な",
+      "description": "胸甲前侧黑底警示",
+      "changed": 1121
+    },
+    {
+      "unit": "body-a2",
+      "symbol": "な",
+      "description": "胸甲后侧黑底警示",
+      "changed": 1121
+    },
+    {
+      "unit": "body-a2",
+      "symbol": 13,
+      "description": "侧胸 · ZAKU II",
+      "changed": 1295
+    },
+    {
+      "unit": "body-a3",
+      "symbol": "な",
+      "description": "胸甲前侧黑底警示",
+      "changed": 1121
+    },
+    {
+      "unit": "body-a3",
+      "symbol": "な",
+      "description": "胸甲后侧黑底警示",
+      "changed": 1121
+    },
+    {
+      "unit": "body-a3",
+      "symbol": 12,
+      "description": "侧胸 · ZEONIC",
+      "changed": 1406
+    },
+    {
+      "unit": "body-a3",
+      "symbol": "け",
+      "description": "舱门黄色箭头",
+      "changed": 1174
+    },
+    {
+      "unit": "body-f19",
+      "symbol": "む",
+      "description": "反应炉 · 两种标识择一",
+      "changed": 973
+    },
+    {
+      "unit": "body-a10",
+      "symbol": "さ",
+      "description": "腹部导管白色警告",
+      "changed": 980
+    },
+    {
+      "unit": "pack-l3",
+      "symbol": "う",
+      "description": "背包侧面黄黑警示",
+      "changed": 998
+    },
+    {
+      "unit": "pack-l3",
+      "symbol": "ね",
+      "description": "背包侧面黄点",
+      "changed": 1374
+    },
+    {
+      "unit": "pack-l1",
+      "symbol": "う",
+      "description": "背包侧面黄黑警示",
+      "changed": 998
+    },
+    {
+      "unit": "pack-l1",
+      "symbol": "ぬ",
+      "description": "背包侧面黄点",
+      "changed": 1392
+    },
+    {
+      "unit": "pack-l2",
+      "symbol": 16,
+      "description": "ZAKU II · MS-06S",
+      "changed": 2215
+    },
+    {
+      "unit": "pack-l2",
+      "symbol": 17,
+      "description": "机师名与背包铭文",
+      "changed": 3670
+    },
+    {
+      "unit": "pack-l2",
+      "symbol": "ち",
+      "description": "排气口黄点警示",
+      "changed": 3013
+    },
+    {
+      "unit": "shield-b2",
+      "symbol": 1,
+      "description": "PRINCIPALITY OF ZEON · 翼徽",
+      "changed": 1521
+    },
+    {
+      "unit": "shield-b2",
+      "symbol": 10,
+      "description": "战果标记 · 上排 5 枚",
+      "changed": 4004
+    },
+    {
+      "unit": "shield-b2",
+      "symbol": 10,
+      "description": "战果标记 · 下排 5 枚",
+      "changed": 2673
+    },
+    {
+      "unit": "spikes-b12",
+      "symbol": 3,
+      "description": "ZEON · 金色吉翁徽章",
+      "changed": 1327
+    },
+    {
+      "unit": "right-arm-c8",
+      "symbol": 15,
+      "description": "A12 · 右肩正面",
+      "changed": 1510
+    },
+    {
+      "unit": "right-arm-c8",
+      "symbol": 6,
+      "description": "MS-06 · 右肩背面",
+      "changed": 1520
+    },
+    {
+      "unit": "right-arm-c8",
+      "symbol": 23,
+      "description": "肩甲下沿白点线",
+      "changed": 1040
+    },
+    {
+      "unit": "right-arm-c8",
+      "symbol": 23,
+      "description": "肩甲下沿白点线",
+      "changed": 1664
+    },
+    {
+      "unit": "right-arm-c7",
+      "symbol": 7,
+      "description": "上臂侧面点线",
+      "changed": 1260
+    },
+    {
+      "unit": "right-arm-c7",
+      "symbol": 8,
+      "description": "上臂侧面点线",
+      "changed": 1260
+    },
+    {
+      "unit": "right-arm-c7",
+      "symbol": "あ",
+      "description": "上臂前方黄带",
+      "changed": 1248
+    },
+    {
+      "unit": "right-arm-a26",
+      "symbol": "ひ",
+      "description": "肘后白色圆圈",
+      "changed": 1407
+    },
+    {
+      "unit": "right-arm-c2",
+      "symbol": 4,
+      "description": "肘部弧形 MS-06",
+      "changed": 1043
+    },
+    {
+      "unit": "right-arm-c1",
+      "symbol": "い",
+      "description": "前臂黄带",
+      "changed": 1245
+    },
+    {
+      "unit": "right-arm-c10",
+      "symbol": "へ",
+      "description": "手背白线",
+      "changed": 1283
+    },
+    {
+      "unit": "left-arm-c7",
+      "symbol": 7,
+      "description": "上臂侧面点线",
+      "changed": 1260
+    },
+    {
+      "unit": "left-arm-c7",
+      "symbol": 8,
+      "description": "上臂侧面点线",
+      "changed": 1260
+    },
+    {
+      "unit": "left-arm-c7",
+      "symbol": "あ",
+      "description": "上臂前方黄带",
+      "changed": 1255
+    },
+    {
+      "unit": "left-arm-a26",
+      "symbol": "ひ",
+      "description": "肘后白色圆圈",
+      "changed": 1412
+    },
+    {
+      "unit": "left-arm-c3",
+      "symbol": 4,
+      "description": "肘部弧形 MS-06",
+      "changed": 1060
+    },
+    {
+      "unit": "left-arm-c1",
+      "symbol": "い",
+      "description": "前臂黄带",
+      "changed": 1240
+    },
+    {
+      "unit": "left-arm-c11",
+      "symbol": "へ",
+      "description": "手背白线",
+      "changed": 1195
+    },
+    {
+      "unit": "waist-a16",
+      "symbol": "ほ",
+      "description": "后裙盖板白字",
+      "changed": 1302
+    },
+    {
+      "unit": "waist-a19",
+      "symbol": "た",
+      "description": "后裙下方小字",
+      "changed": 1401
+    },
+    {
+      "unit": "waist-a19",
+      "symbol": "そ",
+      "description": "后裙下方小字",
+      "changed": 1402
+    },
+    {
+      "unit": "waist-a19",
+      "symbol": "と",
+      "description": "后裙上缘白字",
+      "changed": 1331
+    },
+    {
+      "unit": "waist-a19",
+      "symbol": "ほ",
+      "description": "后裙挂口白字",
+      "changed": 1473
+    },
+    {
+      "unit": "waist-a17",
+      "symbol": "つ",
+      "description": "前裙上侧白色小字",
+      "changed": 1415
+    },
+    {
+      "unit": "waist-a17",
+      "symbol": "そ",
+      "description": "前裙下侧白点线",
+      "changed": 1401
+    },
+    {
+      "unit": "waist-a12",
+      "symbol": "し",
+      "description": "侧裙前上缘白色小字",
+      "changed": 1399
+    },
+    {
+      "unit": "waist-a12",
+      "symbol": "す",
+      "description": "侧裙前缘白字",
+      "changed": 1400
+    },
+    {
+      "unit": "waist-a12",
+      "symbol": "せ",
+      "description": "侧裙后缘白字",
+      "changed": 1400
+    },
+    {
+      "unit": "waist-a12",
+      "symbol": "ほ",
+      "description": "侧裙挂点上方",
+      "changed": 1348
+    },
+    {
+      "unit": "waist-a18",
+      "symbol": "し",
+      "description": "前裙上侧白色小字",
+      "changed": 1411
+    },
+    {
+      "unit": "waist-a18",
+      "symbol": "た",
+      "description": "前裙下侧白点线",
+      "changed": 1402
+    },
+    {
+      "unit": "waist-a11",
+      "symbol": "つ",
+      "description": "侧裙前上缘白色小字",
+      "changed": 1410
+    },
+    {
+      "unit": "waist-a11",
+      "symbol": "せ",
+      "description": "侧裙前缘白字",
+      "changed": 1400
+    },
+    {
+      "unit": "waist-a11",
+      "symbol": "す",
+      "description": "侧裙后缘白字",
+      "changed": 1400
+    },
+    {
+      "unit": "waist-a11",
+      "symbol": "ほ",
+      "description": "侧裙挂点上方",
+      "changed": 1348
+    },
+    {
+      "unit": "right-leg-h20",
+      "symbol": 24,
+      "description": "大腿内架十字标志",
+      "changed": 1331
+    },
+    {
+      "unit": "right-leg-i19",
+      "symbol": 9,
+      "description": "小腿内架白字",
+      "changed": 1406
+    },
+    {
+      "unit": "right-leg-e6",
+      "symbol": "い",
+      "description": "膝后黄带",
+      "changed": 1232
+    },
+    {
+      "unit": "right-leg-e1",
+      "symbol": 19,
+      "description": "前侧喷口旁红黑警告",
+      "changed": 1408
+    },
+    {
+      "unit": "right-leg-e1",
+      "symbol": 26,
+      "description": "后喷口之间双红方块",
+      "changed": 1221
+    },
+    {
+      "unit": "right-leg-e1",
+      "symbol": "の",
+      "description": "小腿圆孔下方小字",
+      "changed": 1410
+    },
+    {
+      "unit": "right-leg-e7",
+      "symbol": 18,
+      "description": "前侧喷口旁红黑警告",
+      "changed": 1397
+    },
+    {
+      "unit": "right-leg-e7",
+      "symbol": 26,
+      "description": "后喷口之间双红方块",
+      "changed": 1224
+    },
+    {
+      "unit": "right-leg-e7",
+      "symbol": "の",
+      "description": "小腿圆孔下方小字",
+      "changed": 1414
+    },
+    {
+      "unit": "right-leg-d5",
+      "symbol": "お",
+      "description": "大腿后上警告",
+      "changed": 1410
+    },
+    {
+      "unit": "right-leg-d5",
+      "symbol": "あ",
+      "description": "膝关节上方黄带",
+      "changed": 1250
+    },
+    {
+      "unit": "right-leg-d5",
+      "symbol": "う",
+      "description": "大腿管口上缘",
+      "changed": 1039
+    },
+    {
+      "unit": "right-leg-d5",
+      "symbol": "き",
+      "description": "大腿侧面小字",
+      "changed": 1403
+    },
+    {
+      "unit": "right-leg-d2",
+      "symbol": 25,
+      "description": "大腿外上侧警示",
+      "changed": 1400
+    },
+    {
+      "unit": "right-leg-d2",
+      "symbol": "え",
+      "description": "前裙下方短铭文",
+      "changed": 1401
+    },
+    {
+      "unit": "right-leg-d2",
+      "symbol": "て",
+      "description": "膝盖上方小字",
+      "changed": 1411
+    },
+    {
+      "unit": "right-leg-d2",
+      "symbol": "こ",
+      "description": "大腿内侧双斜线",
+      "changed": 1402
+    },
+    {
+      "unit": "left-leg-h20",
+      "symbol": 24,
+      "description": "大腿内架十字标志",
+      "changed": 1311
+    },
+    {
+      "unit": "left-leg-i18",
+      "symbol": 9,
+      "description": "小腿内架白字",
+      "changed": 1407
+    },
+    {
+      "unit": "left-leg-e6",
+      "symbol": "い",
+      "description": "膝后黄带",
+      "changed": 1237
+    },
+    {
+      "unit": "left-leg-e9",
+      "symbol": 19,
+      "description": "前侧喷口旁红黑警告",
+      "changed": 1409
+    },
+    {
+      "unit": "left-leg-e9",
+      "symbol": 26,
+      "description": "后喷口之间双红方块",
+      "changed": 1228
+    },
+    {
+      "unit": "left-leg-e9",
+      "symbol": "の",
+      "description": "小腿圆孔下方小字",
+      "changed": 1412
+    },
+    {
+      "unit": "left-leg-e3",
+      "symbol": 18,
+      "description": "前侧喷口旁红黑警告",
+      "changed": 1404
+    },
+    {
+      "unit": "left-leg-e3",
+      "symbol": 26,
+      "description": "后喷口之间双红方块",
+      "changed": 1219
+    },
+    {
+      "unit": "left-leg-e3",
+      "symbol": "の",
+      "description": "小腿圆孔下方小字",
+      "changed": 1414
+    },
+    {
+      "unit": "left-leg-d6",
+      "symbol": "お",
+      "description": "大腿后上警告",
+      "changed": 1408
+    },
+    {
+      "unit": "left-leg-d6",
+      "symbol": "あ",
+      "description": "膝关节上方黄带",
+      "changed": 1249
+    },
+    {
+      "unit": "left-leg-d6",
+      "symbol": "う",
+      "description": "大腿管口上缘",
+      "changed": 1039
+    },
+    {
+      "unit": "left-leg-d6",
+      "symbol": "く",
+      "description": "大腿侧面小字",
+      "changed": 1406
+    },
+    {
+      "unit": "left-leg-d3",
+      "symbol": 25,
+      "description": "大腿外上侧警示",
+      "changed": 1403
+    },
+    {
+      "unit": "left-leg-d3",
+      "symbol": "え",
+      "description": "前裙下方短铭文",
+      "changed": 1402
+    },
+    {
+      "unit": "left-leg-d3",
+      "symbol": "て",
+      "description": "膝盖上方小字",
+      "changed": 1401
+    },
+    {
+      "unit": "left-leg-d3",
+      "symbol": "こ",
+      "description": "大腿内侧双斜线",
+      "changed": 1399
+    },
+    {
+      "unit": "right-foot-a20",
+      "symbol": "に",
+      "description": "鞋底侧面小字",
+      "changed": 1435
+    },
+    {
+      "unit": "right-foot-a20",
+      "symbol": "に",
+      "description": "鞋底侧面小字",
+      "changed": 1435
+    },
+    {
+      "unit": "right-foot-a21",
+      "symbol": "か",
+      "description": "鞋跟白色警示",
+      "changed": 1473
+    },
+    {
+      "unit": "right-foot-a21",
+      "symbol": "は",
+      "description": "鞋跟金色 E",
+      "changed": 1661
+    },
+    {
+      "unit": "right-foot-a21",
+      "symbol": "ふ",
+      "description": "鞋跟金色标记",
+      "changed": 1385
+    },
+    {
+      "unit": "right-foot-d9",
+      "symbol": 29,
+      "description": "脚背黄色倒三角",
+      "changed": 1363
+    },
+    {
+      "unit": "right-foot-d9",
+      "symbol": "え",
+      "description": "脚背下缘小字",
+      "changed": 1423
+    },
+    {
+      "unit": "left-foot-a20",
+      "symbol": "に",
+      "description": "鞋底侧面小字",
+      "changed": 1435
+    },
+    {
+      "unit": "left-foot-a20",
+      "symbol": "に",
+      "description": "鞋底侧面小字",
+      "changed": 1435
+    },
+    {
+      "unit": "left-foot-a21",
+      "symbol": "か",
+      "description": "鞋跟白色警示",
+      "changed": 1473
+    },
+    {
+      "unit": "left-foot-a21",
+      "symbol": "は",
+      "description": "鞋跟金色 E",
+      "changed": 1651
+    },
+    {
+      "unit": "left-foot-a21",
+      "symbol": "ふ",
+      "description": "鞋跟金色标记",
+      "changed": 1385
+    },
+    {
+      "unit": "left-foot-d9",
+      "symbol": 29,
+      "description": "脚背黄色倒三角",
+      "changed": 1371
+    },
+    {
+      "unit": "left-foot-d9",
+      "symbol": "え",
+      "description": "脚背下缘小字",
+      "changed": 1423
+    },
+    {
+      "unit": "machine-j8",
+      "symbol": 20,
+      "description": "弹鼓 · 120mm × 100",
+      "changed": 1404
+    },
+    {
+      "unit": "machine-j8",
+      "symbol": 28,
+      "description": "弹鼓方向三角",
+      "changed": 1372
+    },
+    {
+      "unit": "bazooka-j19",
+      "symbol": 28,
+      "description": "炮口方向三角",
+      "changed": 1372
+    },
+    {
+      "unit": "bazooka-j19",
+      "symbol": 28,
+      "description": "炮口方向三角",
+      "changed": 1372
+    },
+    {
+      "unit": "bazooka-j20",
+      "symbol": 11,
+      "description": "280mm BAZOOKA",
+      "changed": 1419
+    },
+    {
+      "unit": "service-i10",
+      "symbol": 22,
+      "description": "升降台 · KEEP OUT",
+      "changed": 1364
+    },
+    {
+      "unit": "service-i10",
+      "symbol": 22,
+      "description": "升降台 · KEEP OUT",
+      "changed": 1364
+    }
+  ],
+  "shield": {
+    "view": [
+      -94,
+      15
+    ],
+    "pixels": [
+      780,
+      1320
+    ],
+    "groups": [
+      5,
+      5
+    ],
+    "backPixels": 0,
+    "labels": [
+      "PRINCIPALITY OF",
+      "ZEON",
+      "Winged crest",
+      "Upper row",
+      "Lower row"
+    ],
+    "metric": "Visible bounds relative to face, [left,top,right,bottom] in percent. Photo corners estimated. Not dimensional accuracy.",
+    "photoPct": [
+      [
+        15.45,
+        16.62,
+        82.94,
+        18.6
+      ],
+      [
+        10.07,
+        20.46,
+        88.22,
+        27.14
+      ],
+      [
+        27.19,
+        28.61,
+        73.3,
+        50.38
+      ],
+      [
+        23.33,
+        53.6,
+        80.17,
+        57.85
+      ],
+      [
+        23.24,
+        62.24,
+        79.46,
+        66.25
+      ]
+    ],
+    "modelPct": [
+      [
+        16.01,
+        16.67,
+        83.99,
+        18.52
+      ],
+      [
+        10.96,
+        20.45,
+        89.04,
+        27.19
+      ],
+      [
+        26.97,
+        28.62,
+        73.03,
+        50.42
+      ],
+      [
+        22.37,
+        53.7,
+        79.17,
+        57.74
+      ],
+      [
+        22.37,
+        62.29,
+        79.17,
+        66.33
+      ]
+    ],
+    "maxDeltaPctPoints": 1.05
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "kit": "MG 1/100 MS-06S シャア専用ザク Ver.2.0",
+  "date": "2026-12-27",
+  "manual": {
+    "entry": "https://manual.bandai-hobby.net/menus/detail/834",
+    "file": "https://manual.bandai-hobby.net/pdf/834.pdf",
+    "printedPages": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  "searches": [
+    {
+      "channel": "manual.bandai-hobby.net",
+      "query": "2001372",
+      "url": "https://manual.bandai-hobby.net/?freeword=2001372",
+      "result": "品番指向 834 条目。与官册标题一致。"
+    },
+    {
+      "channel": "gundamsblog.net",
+      "query": "MG シャア専用ザク Ver.2.0 ガンダムデカール",
+      "url": "https://gundamsblog.net/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%E3%83%87%E3%82%AB%E3%83%BC%E3%83%AB",
+      "result": "检出 2007 版评测和同套件板件页。B12 与 R31 拍到了两张随盒贴纸。"
+    },
+    {
+      "channel": "gundamsblog.net",
+      "query": "MG シャア専用ザク Ver.2.0 シールド",
+      "url": "https://gundamsblog.net/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89",
+      "result": "同一篇评测中的 B38、B42 可查盾牌折边、支臂与内框。"
+    },
+    {
+      "channel": "gundamsblog.net",
+      "query": "MG シャア専用ザク Ver.2.0 ランナー",
+      "url": "https://gundamsblog.net/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC",
+      "result": "同版板件页的 R28 为 I 板，交叉核对后喷口数量。"
+    },
+    {
+      "channel": "gunplapocchi.com",
+      "query": "MG シャア専用ザク Ver.2.0 マーキングシール",
+      "url": "https://gunplapocchi.com/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E3%83%9E%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%BC%E3%83%AB",
+      "result": "找到 MG MS-06S Ver.2.0 评测。排除同名 HGUC、RG 和 1/144 版。"
+    },
+    {
+      "channel": "gunplapocchi.com",
+      "query": "MG シャア専用ザク Ver.2.0 素組み 背面",
+      "url": "https://gunplapocchi.com/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E7%B4%A0%E7%B5%84%E3%81%BF%20%E8%83%8C%E9%9D%A2",
+      "result": "未由该组合词获得量尺视图，改查同站评测 P22–24。"
+    },
+    {
+      "channel": "gundamsblog.net",
+      "query": "MG MS-06S シャア専用ザク Ver.2.0 可動",
+      "url": "https://gundamsblog.net/?s=MG%20MS-06S%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E5%8F%AF%E5%8B%95",
+      "result": "检查同版评测中手掌与肩部的局部照片。"
+    },
+    {
+      "channel": "ganpura-t.com",
+      "query": "MG シャア専用ザク Ver.2.0 デカール",
+      "url": "https://ganpura-t.com/?s=MG%20%E3%82%B7%E3%83%A3%E3%82%A2%E5%B0%82%E7%94%A8%E3%82%B6%E3%82%AF%20Ver.2.0%20%E3%83%87%E3%82%AB%E3%83%BC%E3%83%AB",
+      "result": "未用返回内容作为本版贴纸依据。"
+    },
+    {
+      "channel": "www.dalong.net",
+      "query": "MG 98 / Char’s Zaku II Ver.2.0",
+      "url": "https://www.dalong.net/reviews/mg/mg_cata.htm",
+      "result": "由大龙 MG 图录核对 MG 98 版本。按标题和图注查看对应实拍。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "V2-B4",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0003-2.jpg",
+      "kind": "同版实拍",
+      "observation": "素组正面，腿甲厚度、膝轴与拳形"
+    },
+    {
+      "id": "V2-B5",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0004-2.jpg",
+      "kind": "同版实拍",
+      "observation": "素组背面，后裙与喷口"
+    },
+    {
+      "id": "V2-B6",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0005-2.jpg",
+      "kind": "同版实拍",
+      "observation": "素组斜后，踝甲开口"
+    },
+    {
+      "id": "V2-B7",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0006-2.jpg",
+      "kind": "同版实拍",
+      "observation": "低机位，盾牌外缘与背光轮廓"
+    },
+    {
+      "id": "V2-B8",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0007-2.jpg",
+      "kind": "同版实拍",
+      "observation": "俯视，盾牌上沿、胸口与头盔"
+    },
+    {
+      "id": "V2-B9",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0008-3.jpg",
+      "kind": "同版实拍",
+      "observation": "俯视，背包连接与圆肩甲外形"
+    },
+    {
+      "id": "V2-B12",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0013-2.jpg",
+      "kind": "同版实拍",
+      "observation": "转印贴和标记贴同框，可分辨文字组织与告警色。"
+    },
+    {
+      "id": "V2-B26",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0039-2.jpg",
+      "kind": "同版实拍",
+      "observation": "头部近照，外壳与镜窗"
+    },
+    {
+      "id": "V2-B27",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0040-2.jpg",
+      "kind": "同版实拍",
+      "observation": "头部和动力管"
+    },
+    {
+      "id": "V2-B31",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0043-2.jpg",
+      "kind": "同版实拍",
+      "observation": "胸口外甲和管线"
+    },
+    {
+      "id": "V2-B35",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0046-3.jpg",
+      "kind": "同版实拍",
+      "observation": "腰部装甲"
+    },
+    {
+      "id": "V2-B36",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0047-3.jpg",
+      "kind": "同版实拍",
+      "observation": "后裙盖板和中央挂点"
+    },
+    {
+      "id": "V2-B38",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0049-3.jpg",
+      "kind": "同版实拍",
+      "observation": "右肩外板侧面与上臂"
+    },
+    {
+      "id": "V2-B40",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0052-2.jpg",
+      "kind": "同版实拍",
+      "observation": "手臂上方，方肩开口"
+    },
+    {
+      "id": "V2-B41",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0053-3.jpg",
+      "kind": "同版实拍",
+      "observation": "握拳、拇指和指关节"
+    },
+    {
+      "id": "V2-B42",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0054-2.jpg",
+      "kind": "同版实拍",
+      "observation": "B1 正反边界、孔形及支臂"
+    },
+    {
+      "id": "V2-B43",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0055-3.jpg",
+      "kind": "同版实拍",
+      "observation": "B11 与 B12 曲面和尖刺底座"
+    },
+    {
+      "id": "V2-B44",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0056-3.jpg",
+      "kind": "同版实拍",
+      "observation": "刺甲内侧骨架和肩部支臂"
+    },
+    {
+      "id": "V2-B45",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0057-3.jpg",
+      "kind": "同版实拍",
+      "observation": "膝甲与腿部动力管"
+    },
+    {
+      "id": "V2-B46",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0059-3.jpg",
+      "kind": "同版实拍",
+      "observation": "腿部内外关系"
+    },
+    {
+      "id": "V2-B47",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0060-3.jpg",
+      "kind": "同版实拍",
+      "observation": "后喷口、踝甲和腿甲开口"
+    },
+    {
+      "id": "V2-B48",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0061-3.jpg",
+      "kind": "同版实拍",
+      "observation": "脚踝、裸露内架"
+    },
+    {
+      "id": "V2-B49",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0062-3.jpg",
+      "kind": "同版实拍",
+      "observation": "D9 足背甲、鞋底浅弧与外轮廓"
+    },
+    {
+      "id": "V2-B51",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0064-3.jpg",
+      "kind": "同版实拍",
+      "observation": "背包和双主喷口"
+    },
+    {
+      "id": "V2-B52",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/0065-3.jpg",
+      "kind": "同版实拍",
+      "observation": "背包近照"
+    },
+    {
+      "id": "V2-R28",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0%e3%81%ae%e3%83%91%e3%83%83%e3%82%b1%e3%83%bc%e3%82%b8%e3%83%bb%e3%83%a9%e3%83%b3%e3%83%8a%e3%83%bc",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/028.jpg",
+      "kind": "同版实拍",
+      "observation": "I 板实物，I22 六件、I23 四件。"
+    },
+    {
+      "id": "V2-R31",
+      "reviewed": true,
+      "source": "https://gundamsblog.net/%e3%82%ac%e3%83%b3%e3%83%97%e3%83%a9/mg-%e3%82%b7%e3%83%a3%e3%82%a2%e5%b0%82%e7%94%a8%e3%82%b6%e3%82%af-ver-2-0%e3%81%ae%e3%83%91%e3%83%83%e3%82%b1%e3%83%bc%e3%82%b8%e3%83%bb%e3%83%a9%e3%83%b3%e3%83%8a%e3%83%bc",
+      "image": "https://gundamsblog.net/wp-content/uploads/2023/08/031.jpg",
+      "kind": "同版实拍",
+      "observation": "原盒两张贴纸，翼徽分羽、字重与两排击坠标记。"
+    },
+    {
+      "id": "V2-P16",
+      "reviewed": true,
+      "source": "https://gunplapocchi.com/mg-char-zaku-ver2/",
+      "image": "https://gunplapocchi.com/wp-content/uploads/2021/05/MG-CHAR-ZAKU-Ver2-04.jpg",
+      "kind": "同版实拍",
+      "observation": "独立来源的随盒贴纸照片，用于区分转印贴与标记贴。"
+    },
+    {
+      "id": "V2-P22",
+      "reviewed": true,
+      "source": "https://gunplapocchi.com/mg-char-zaku-ver2/",
+      "image": "https://gunplapocchi.com/wp-content/uploads/2021/05/MG-CHAR-ZAKU-Ver2-10.jpg",
+      "kind": "同版实拍",
+      "observation": "站姿正面"
+    },
+    {
+      "id": "V2-P23",
+      "reviewed": true,
+      "source": "https://gunplapocchi.com/mg-char-zaku-ver2/",
+      "image": "https://gunplapocchi.com/wp-content/uploads/2021/05/MG-CHAR-ZAKU-Ver2-11.jpg",
+      "kind": "同版实拍",
+      "observation": "站姿斜前"
+    },
+    {
+      "id": "V2-P24",
+      "reviewed": true,
+      "source": "https://gunplapocchi.com/mg-char-zaku-ver2/",
+      "image": "https://gunplapocchi.com/wp-content/uploads/2021/05/MG-CHAR-ZAKU-Ver2-12.jpg",
+      "kind": "同版实拍",
+      "observation": "另一站姿斜后"
+    },
+    {
+      "id": "V2-D04",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_04.jpg",
+      "kind": "同版贴标作例",
+      "observation": "右肩前面 ⑮ 字距、あ 位置和腹部线条"
+    },
+    {
+      "id": "V2-D05",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_05.jpg",
+      "kind": "同版贴标作例",
+      "observation": "腿和脚背告警"
+    },
+    {
+      "id": "V2-D08",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_08.jpg",
+      "kind": "同版贴标作例",
+      "observation": "每条腿三个后喷口、㉖ 与鞋底"
+    },
+    {
+      "id": "V2-D09",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_09.jpg",
+      "kind": "同版贴标作例",
+      "observation": "小腿前侧喷口、鞋侧金色字样"
+    },
+    {
+      "id": "V2-D10",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_10.jpg",
+      "kind": "同版贴标作例",
+      "observation": "L2 正面 ⑯、⑰、黄点与侧部贴纸"
+    },
+    {
+      "id": "V2-D11",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_11.jpg",
+      "kind": "同版贴标作例",
+      "observation": "背包仰视和主喷口机件"
+    },
+    {
+      "id": "V2-D21",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_21.jpg",
+      "kind": "同版贴标作例",
+      "observation": "背包卸下后的 ㉑"
+    },
+    {
+      "id": "V2-D22",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_22.jpg",
+      "kind": "同版贴标作例",
+      "observation": "小腿内架后侧喷口与鞋侧金色贴纸"
+    },
+    {
+      "id": "V2-D29",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_29.jpg",
+      "kind": "同版贴标作例",
+      "observation": "右侧粉色的 MG 98 为盾牌字样、翼徽与两排 ⑩ 的主依据。左侧绿色盾牌贴法不使用。"
+    },
+    {
+      "id": "V2-D31",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_31.jpg",
+      "kind": "同版贴标作例",
+      "observation": "右侧粉色机体背包及 C8 背面 ⑥。"
+    },
+    {
+      "id": "V2-D57",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_57.jpg",
+      "kind": "同版贴标作例",
+      "observation": "B5 侧面双线和面罩警示，B3、B4 二选一。"
+    },
+    {
+      "id": "V2-D63",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_63.jpg",
+      "kind": "同版贴标作例",
+      "observation": "无手持装备时的右侧盾牌和升降台"
+    },
+    {
+      "id": "V2-D64",
+      "reviewed": true,
+      "source": "https://www.dalong.net/reviews/mg/mg98/mg98_p.htm",
+      "image": "https://www.dalong.net/reviews/mg/mg98/p/mg98_64.jpg",
+      "kind": "同版贴标作例",
+      "observation": "胸口、舱门与机师位置"
+    }
+  ]
+}
